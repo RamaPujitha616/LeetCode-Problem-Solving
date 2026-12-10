@@ -6,6 +6,7 @@ My daily LeetCode problem solutions using Python
 ## Array
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0055-jump-game) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Two Pointers
 |  |
@@ -14,6 +15,7 @@ My daily LeetCode problem solutions using Python
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0055-jump-game) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Sorting
 |  |
@@ -27,4 +29,8 @@ My daily LeetCode problem solutions using Python
 |  |
 | ------- |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
