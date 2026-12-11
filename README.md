@@ -8,6 +8,7 @@ My daily LeetCode problem solutions using Python
 | ------- |
 | [0045-jump-game-ii](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0435-non-overlapping-intervals) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Two Pointers
 |  |
@@ -18,10 +19,12 @@ My daily LeetCode problem solutions using Python
 | ------- |
 | [0045-jump-game-ii](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0435-non-overlapping-intervals) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0435-non-overlapping-intervals) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Heap (Priority Queue)
 |  |
@@ -36,4 +39,5 @@ My daily LeetCode problem solutions using Python
 | ------- |
 | [0045-jump-game-ii](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/RamaPujitha616/LeetCode-Problem-Solving/tree/master/0435-non-overlapping-intervals) |
 <!---LeetCode Topics End-->
