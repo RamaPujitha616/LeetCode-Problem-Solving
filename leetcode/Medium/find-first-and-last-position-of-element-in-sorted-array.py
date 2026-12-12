@@ -1,45 +1,41 @@
 // Problem: Find First and Last Position of Element in Sorted Array
 // Platform: leetcode
 // Rating/Difficulty: Medium
-// Language: python
+// Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
-// Solved on: 2026-12-12T12:10:48.891Z
+// Solved on: 2026-12-12T12:11:15.579Z
 
 class Solution(object):
-    def searchRange(self, nums, target):
+    def searchRange(self, nums, x):
         l=0
-        f=0
-        res=-1
-        re=-1
-        h=len(nums)-1
-        while(l<=h):
-            m=(l+h)//2
-            if(nums[m]==target):
-                f=1
-                l=m+1
-            elif (nums[m]<target):
-                l=m+1
+        n=len(nums)
+        r=n-1
+        first=-1
+        mid=0
+        while( l<=r):
+            mid=l+(r-l)//2
+            if nums[mid]==x:
+                first=mid
+                r=mid-1
+            elif nums[mid]<x:
+                l=mid+1
             else:
-                h=m-1
-        if f==1:
-            r=h
+                r=mid-1
+        if first==-1:
+            return [-1,-1]
         l=0
-        h=len(nums)-1
-        while(l<=h):
-            m=(l+h)//2
-            if(nums[m]==target):
-                f=1
-                h=m-1
-                res=m
-            elif (nums[m]<target):
-                l=m+1
+        r=n-1
+        last=-1
+        mid=0
+        while(l<=r):
+            mid=l+(r-l)//2
+            if nums[mid]==x:
+                last=mid
+                l=mid+1
+            elif nums[mid]<x:
+                l=mid+1
             else:
-                h=m-1
-        if f==1:
-            return(res,r)
-        else:
-            return(-1,-1)
-    
-
-        
+                r=mid-1
+       
+        return [ first, last]
