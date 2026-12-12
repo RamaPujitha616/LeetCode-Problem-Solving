@@ -1,0 +1,63 @@
+name: Update LeetCode README
+
+on:
+  push:
+    paths:
+      - 'leetcode/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update README
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.parse import quote
+
+          root = Path("leetcode")
+          readme = Path("README.md")
+
+          start = "<!-- LEETCODE-LIST-START -->"
+          end = "<!-- LEETCODE-LIST-END -->"
+
+          rows = [start, "## LeetCode Problems", ""]
+
+          if root.exists():
+              for file in sorted(root.rglob("*")):
+                  if file.is_file():
+                      title = file.stem
+                      path = quote(file.as_posix(), safe="/")
+                      rows.append(f"- [{title}]({path})")
+
+          rows.extend(["", end, ""])
+          section = "\n".join(rows)
+
+          old = readme.read_text(encoding="utf-8") if readme.exists() else ""
+
+          if start in old and end in old:
+              before = old.split(start, 1)[0]
+              after = old.split(end, 1)[1]
+              updated = before + section + after
+          else:
+              updated = old.rstrip() + "\n\n" + section
+
+          readme.write_text(updated, encoding="utf-8")
+          print("README updated!")
+
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Update LeetCode README"
+          git push
