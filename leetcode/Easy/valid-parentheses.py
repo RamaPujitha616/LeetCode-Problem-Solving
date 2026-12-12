@@ -1,10 +1,10 @@
 // Problem: Valid Parentheses
 // Platform: leetcode
 // Rating/Difficulty: Easy
-// Language: python
+// Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/valid-parentheses/
-// Solved on: 2026-12-12T12:27:17.788Z
+// Solved on: 2026-12-12T12:27:33.325Z
 
 class Solution(object):
     def isValid(self, s):
@@ -20,3 +20,4 @@ class Solution(object):
                 if not lst or lst.pop()!=i:
                     return False
         return len(lst)==0
+        
