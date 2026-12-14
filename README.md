@@ -5,6 +5,7 @@
 
 - [backspace-string-compare](leetcode/Easy/backspace-string-compare.py)
 - [longest-subsequence-with-prime-differences-i](leetcode/Easy/longest-subsequence-with-prime-differences-i.py)
+- [next-greater-element-i](leetcode/Easy/next-greater-element-i.py)
 - [remove-duplicates-from-sorted-array](leetcode/Easy/remove-duplicates-from-sorted-array.py)
 - [valid-parentheses](leetcode/Easy/valid-parentheses.py)
 - [count-pairs-with-equal-digit-sum-and-index-gap](leetcode/Medium/count-pairs-with-equal-digit-sum-and-index-gap.py)
@@ -12,6 +13,7 @@
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
