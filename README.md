@@ -13,6 +13,31 @@
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 
 <!-- LEETCODE-LIST-END -->
+---
+
+## GeeksforGeeks Problems
+
+Solutions submitted on GeeksforGeeks.
+
+## Codeforces Problems
+
+Solutions submitted on Codeforces.
+
+## CodeChef Problems
+
+Solutions submitted on CodeChef.
+
+## HackerRank Problems
+
+Solutions submitted on HackerRank.
+
+## NeetCode Problems
+
+Solutions submitted on NeetCode.
+
+## Other Coding Platforms
+
+Additional competitive programming solutions.
 
 
 
