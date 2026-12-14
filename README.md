@@ -33,6 +33,7 @@
 ---
 
 <!-- GFG-LIST-START -->
+- [immediate-smaller-element1142](./geeksforgeeks/Practice/immediate-smaller-element1142.py)
 - [next-larger-element-1587115620](./geeksforgeeks/Practice/next-larger-element-1587115620.py)
 <!-- GFG-LIST-END -->
 ---
