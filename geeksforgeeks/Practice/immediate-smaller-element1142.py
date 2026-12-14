@@ -3,7 +3,7 @@
 // Language: unknown
 // Verdict: Accepted
 // URL: https://www.geeksforgeeks.org/problems/immediate-smaller-element1142/1
-// Solved on: 2026-12-14T17:26:09.217Z
+// Solved on: 2026-12-14T17:26:16.205Z
 
 class Solution:
     def nextSmallerEle(self, arr):
