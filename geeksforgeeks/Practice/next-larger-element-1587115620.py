@@ -3,7 +3,7 @@
 // Language: unknown
 // Verdict: Accepted
 // URL: https://www.geeksforgeeks.org/problems/next-larger-element-1587115620/1
-// Solved on: 2026-12-14T13:48:02.432Z
+// Solved on: 2026-12-14T13:52:13.150Z
 
 class Solution:
     def nextLargerElement(self, arr):
