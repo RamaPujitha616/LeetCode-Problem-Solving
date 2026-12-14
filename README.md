@@ -3,6 +3,7 @@
 <!-- LEETCODE-LIST-START -->
 ## LeetCode Problems
 
+- [backspace-string-compare](leetcode/Easy/backspace-string-compare.py)
 - [longest-subsequence-with-prime-differences-i](leetcode/Easy/longest-subsequence-with-prime-differences-i.py)
 - [remove-duplicates-from-sorted-array](leetcode/Easy/remove-duplicates-from-sorted-array.py)
 - [valid-parentheses](leetcode/Easy/valid-parentheses.py)
@@ -11,6 +12,7 @@
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
