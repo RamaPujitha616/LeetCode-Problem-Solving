@@ -7,12 +7,14 @@
 - [longest-subsequence-with-prime-differences-i](leetcode/Easy/longest-subsequence-with-prime-differences-i.py)
 - [next-greater-element-i](leetcode/Easy/next-greater-element-i.py)
 - [remove-duplicates-from-sorted-array](leetcode/Easy/remove-duplicates-from-sorted-array.py)
+- [single-number](leetcode/Easy/single-number.py)
 - [valid-parentheses](leetcode/Easy/valid-parentheses.py)
 - [count-pairs-with-equal-digit-sum-and-index-gap](leetcode/Medium/count-pairs-with-equal-digit-sum-and-index-gap.py)
 - [find-first-and-last-position-of-element-in-sorted-array](leetcode/Medium/find-first-and-last-position-of-element-in-sorted-array.py)
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 ---
 
