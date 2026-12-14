@@ -12,6 +12,7 @@
 - [number-of-1-bits](leetcode/Easy/number-of-1-bits.py)
 - [power-of-two](leetcode/Easy/power-of-two.py)
 - [remove-duplicates-from-sorted-array](leetcode/Easy/remove-duplicates-from-sorted-array.py)
+- [reverse-bits](leetcode/Easy/reverse-bits.py)
 - [single-number](leetcode/Easy/single-number.py)
 - [smallest-number-with-all-set-bits](leetcode/Easy/smallest-number-with-all-set-bits.py)
 - [sum-of-values-at-indices-with-k-set-bits](leetcode/Easy/sum-of-values-at-indices-with-k-set-bits.py)
@@ -21,6 +22,7 @@
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
