@@ -12,6 +12,7 @@
 - [power-of-two](leetcode/Easy/power-of-two.py)
 - [remove-duplicates-from-sorted-array](leetcode/Easy/remove-duplicates-from-sorted-array.py)
 - [single-number](leetcode/Easy/single-number.py)
+- [smallest-number-with-all-set-bits](leetcode/Easy/smallest-number-with-all-set-bits.py)
 - [sum-of-values-at-indices-with-k-set-bits](leetcode/Easy/sum-of-values-at-indices-with-k-set-bits.py)
 - [valid-parentheses](leetcode/Easy/valid-parentheses.py)
 - [count-pairs-with-equal-digit-sum-and-index-gap](leetcode/Medium/count-pairs-with-equal-digit-sum-and-index-gap.py)
@@ -19,6 +20,7 @@
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
