@@ -17,8 +17,7 @@
 ---
 
 <!-- GFG-LIST-START -->
-## GeeksforGeeks Problems
-
+- [next-larger-element-1587115620](./geeksforgeeks/Practice/next-larger-element-1587115620.py)
 <!-- GFG-LIST-END -->
 ---
 <!-- CODEFORCES-LIST-START -->
