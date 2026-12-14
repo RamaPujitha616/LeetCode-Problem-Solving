@@ -15,33 +15,29 @@
 <!-- LEETCODE-LIST-END -->
 ---
 
+<!-- GFG-LIST-START -->
 ## GeeksforGeeks Problems
-<!-- GREEKSFORGREEKS-LIST-START -->
-<!-- GREEKSFORGREEKS-LIST-END -->
-Solutions submitted on GeeksforGeeks.
 
+<!-- GFG-LIST-END -->
+
+<!-- CODEFORCES-LIST-START -->
 ## Codeforces Problems
 
-Solutions submitted on Codeforces.
+<!-- CODEFORCES-LIST-END -->
 
+<!-- CODECHEF-LIST-START -->
 ## CodeChef Problems
 
-Solutions submitted on CodeChef.
+<!-- CODECHEF-LIST-END -->
 
+<!-- HACKERRANK-LIST-START -->
 ## HackerRank Problems
 
-Solutions submitted on HackerRank.
+<!-- HACKERRANK-LIST-END -->
 
+<!-- NEETCODE-LIST-START -->
 ## NeetCode Problems
 
-Solutions submitted on NeetCode.
-
-## Other Coding Platforms
-
-Additional competitive programming solutions.
-
-
-
-
+<!-- NEETCODE-LIST-END -->
 
 
