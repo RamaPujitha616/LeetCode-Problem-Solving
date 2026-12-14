@@ -4,6 +4,7 @@
 ## LeetCode Problems
 
 - [backspace-string-compare](leetcode/Easy/backspace-string-compare.py)
+- [decode-xored-array](leetcode/Easy/decode-xored-array.py)
 - [longest-subsequence-with-prime-differences-i](leetcode/Easy/longest-subsequence-with-prime-differences-i.py)
 - [missing-number](leetcode/Easy/missing-number.py)
 - [next-greater-element-i](leetcode/Easy/next-greater-element-i.py)
@@ -17,6 +18,7 @@
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
