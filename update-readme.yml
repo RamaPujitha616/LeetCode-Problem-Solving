@@ -1,0 +1,72 @@
+from pathlib import Path
+from urllib.parse import quote
+
+README = Path("README.md")
+
+PLATFORMS = {
+    "geeksforgeeks": ("GFG-LIST-START", "GFG-LIST-END"),
+    "codeforces": ("CODEFORCES-LIST-START", "CODEFORCES-LIST-END"),
+    "codechef": ("CODECHEF-LIST-START", "CODECHEF-LIST-END"),
+    "hackerrank": ("HACKERRANK-LIST-START", "HACKERRANK-LIST-END"),
+}
+
+def generate_links(folder):
+    root = Path(folder)
+    if not root.exists():
+        return []
+
+    files = sorted(
+        p for p in root.rglob("*")
+        if p.is_file()
+        and p.suffix.lower() not in {".md", ".json"}
+    )
+
+    links = []
+    for file in files:
+        name = file.stem.replace("-", " ").replace("_", " ")
+        path = quote(file.as_posix(), safe="/")
+        links.append(f"- [{name}]({path})")
+
+    return links
+
+def update_section(content, start_marker, end_marker, links):
+    start = f"<!-- {start_marker} -->"
+    end = f"<!-- {end_marker} -->"
+
+    if start not in content or end not in content:
+        print(f"Markers missing: {start_marker}")
+        return content
+
+    before, remaining = content.split(start, 1)
+    _, after = remaining.split(end, 1)
+
+    heading = {
+        "GFG-LIST-START": "## GeeksforGeeks Problems",
+        "CODEFORCES-LIST-START": "## Codeforces Problems",
+        "CODECHEF-LIST-START": "## CodeChef Problems",
+        "HACKERRANK-LIST-START": "## HackerRank Problems",
+    }[start_marker]
+
+    body = "\n" + heading + "\n\n"
+
+    if links:
+        body += "\n".join(links) + "\n"
+    else:
+        body += "_No solutions submitted yet._\n"
+
+    return before + start + body + end + after
+
+def main():
+    content = README.read_text(encoding="utf-8")
+
+    for folder, markers in PLATFORMS.items():
+        content = update_section(
+            content, markers[0], markers[1],
+            generate_links(folder)
+        )
+
+    README.write_text(content, encoding="utf-8")
+    print("README updated!")
+
+if __name__ == "__main__":
+    main()
