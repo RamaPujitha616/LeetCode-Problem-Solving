@@ -7,6 +7,7 @@
 - [longest-subsequence-with-prime-differences-i](leetcode/Easy/longest-subsequence-with-prime-differences-i.py)
 - [next-greater-element-i](leetcode/Easy/next-greater-element-i.py)
 - [number-of-1-bits](leetcode/Easy/number-of-1-bits.py)
+- [power-of-two](leetcode/Easy/power-of-two.py)
 - [remove-duplicates-from-sorted-array](leetcode/Easy/remove-duplicates-from-sorted-array.py)
 - [single-number](leetcode/Easy/single-number.py)
 - [valid-parentheses](leetcode/Easy/valid-parentheses.py)
@@ -15,6 +16,7 @@
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
