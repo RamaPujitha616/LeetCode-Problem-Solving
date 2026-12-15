@@ -16,6 +16,7 @@
 - [power-of-two](leetcode/Easy/power-of-two.py)
 - [remove-duplicates-from-sorted-array](leetcode/Easy/remove-duplicates-from-sorted-array.py)
 - [remove-duplicates-from-sorted-list](leetcode/Easy/remove-duplicates-from-sorted-list.py)
+- [remove-linked-list-elements](leetcode/Easy/remove-linked-list-elements.py)
 - [reverse-bits](leetcode/Easy/reverse-bits.py)
 - [reverse-linked-list](leetcode/Easy/reverse-linked-list.py)
 - [single-number](leetcode/Easy/single-number.py)
@@ -29,6 +30,7 @@
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
