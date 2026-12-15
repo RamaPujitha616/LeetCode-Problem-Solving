@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/middle-of-the-linked-list/
-// Solved on: 2026-12-15T06:36:09.912Z
+// Solved on: 2026-12-15T06:45:55.910Z
 
 # Definition for singly-linked list.
 # class ListNode:
@@ -13,16 +13,14 @@
 #         self.next = next
 class Solution:
     def middleNode(self, head: ListNode | None) -> ListNode | None:
-        len=0
-        temp=head
-        while temp!=None:
-            len+=1
-            temp=temp.next
-        mid=len//2
-        temp1=head
-        for i in range(mid):
-            temp1=temp1.next
-        return temp1    
+        slow=head
+        fast=head
+        while (fast!=None and fast.next!=None):
+            fast=fast.next.next
+            slow=slow.next
+        return slow
+        
+
     
 
         
