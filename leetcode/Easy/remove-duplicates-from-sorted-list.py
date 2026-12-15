@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/remove-duplicates-from-sorted-list/
-// Solved on: 2026-12-15T16:41:41.157Z
+// Solved on: 2026-12-15T16:41:50.992Z
 
 # Definition for singly-linked list.
 # class ListNode:
