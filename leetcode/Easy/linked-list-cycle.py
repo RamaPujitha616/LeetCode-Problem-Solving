@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/linked-list-cycle/
-// Solved on: 2026-12-15T07:04:11.226Z
+// Solved on: 2026-12-15T07:14:48.949Z
 
 # Definition for singly-linked list.
 # class ListNode:
@@ -16,10 +16,11 @@ class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
         lst=[]
         slow=head
-        while(slow!=None):
-            lst.append(slow)
+        fast=head
+        while(fast!=None and fast.next!=None):
+            fast=fast.next.next
             slow=slow.next
-            if slow in lst:
+            if fast==slow:
                 return True     
         return False
                 
