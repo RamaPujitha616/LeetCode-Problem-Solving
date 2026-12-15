@@ -8,6 +8,7 @@
 - [decode-xored-array](leetcode/Easy/decode-xored-array.py)
 - [linked-list-cycle](leetcode/Easy/linked-list-cycle.py)
 - [longest-subsequence-with-prime-differences-i](leetcode/Easy/longest-subsequence-with-prime-differences-i.py)
+- [merge-two-sorted-lists](leetcode/Easy/merge-two-sorted-lists.py)
 - [middle-of-the-linked-list](leetcode/Easy/middle-of-the-linked-list.py)
 - [missing-number](leetcode/Easy/missing-number.py)
 - [next-greater-element-i](leetcode/Easy/next-greater-element-i.py)
@@ -27,6 +28,7 @@
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
