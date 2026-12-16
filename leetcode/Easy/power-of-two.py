@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/power-of-two/
-// Solved on: 2026-12-14T14:52:08.821Z
+// Solved on: 2026-12-16T07:20:23.705Z
 
 class Solution:
     def isPowerOfTwo(self, n: int) -> bool:
