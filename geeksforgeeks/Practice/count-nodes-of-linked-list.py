@@ -3,13 +3,13 @@
 // Language: unknown
 // Verdict: Accepted
 // URL: https://www.geeksforgeeks.org/problems/count-nodes-of-linked-list/1?source=explore
-// Solved on: 2026-12-16T14:50:54.316Z
+// Solved on: 2026-12-16T14:51:27.758Z
 
 #Structure of linked list Node
-class Node:
+'''class Node:
     def __init__(self, data):
         self.data = data
-        self.next = None
+        self.next = None'''
 
 class Solution:
     def getCount(self, head):
