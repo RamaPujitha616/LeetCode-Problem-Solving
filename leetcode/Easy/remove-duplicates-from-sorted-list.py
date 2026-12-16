@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/remove-duplicates-from-sorted-list/
-// Solved on: 2026-12-15T16:41:50.992Z
+// Solved on: 2026-12-16T05:30:03.273Z
 
 # Definition for singly-linked list.
 # class ListNode:
@@ -14,16 +14,13 @@
 class Solution:
     def deleteDuplicates(self, head: ListNode | None) -> ListNode | None:
         temp=head
-        d=[]
-        while temp!=None:
-            if temp.val not in d:
-                d.append(temp.val)
-            temp=temp.next
-        dummy = ListNode(0)
-        temp = dummy
+        while(temp!=None and temp.next!=None):
+            if temp.val==temp.next.val:
+                temp.next=temp.next.next
+            else:
+                temp=temp.next
+        return head
 
-        for i in d:
-            temp.next = ListNode(i)
-            temp = temp.next
 
-        return dummy.next
+
+        
