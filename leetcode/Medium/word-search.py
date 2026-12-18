@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/word-search/
-// Solved on: 2026-12-18T03:45:20.630Z
+// Solved on: 2026-12-18T04:33:26.925Z
 
 class Solution:
     def exist(self, board: list[list[str]],word: str) -> bool:
