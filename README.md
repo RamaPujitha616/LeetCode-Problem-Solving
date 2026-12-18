@@ -80,6 +80,8 @@ Consistency is the key to becoming a better problem solver.
 - [remove-nth-node-from-end-of-list](leetcode/Medium/remove-nth-node-from-end-of-list.py)
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 - [reverse-linked-list-ii](leetcode/Medium/reverse-linked-list-ii.py)
+- [subsets](leetcode/Medium/subsets.py)
 - [word-search](leetcode/Medium/word-search.py)
 
 <!-- LEETCODE-LIST-END -->
+
