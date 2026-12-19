@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/same-tree/
-// Solved on: 2026-12-19T04:04:10.381Z
+// Solved on: 2026-12-19T04:07:56.400Z
 
 # Definition for a binary tree node.
 # class TreeNode:
@@ -19,8 +19,8 @@ class Solution:
         elif p.val!=q.val:
             return False
         elif p.val==q.val:
-            return self.isSameTree(p.left,q.left) and self.isSameTree(p.right,q.right)
-        return True
+            return self.isSameTree(p.left,q.left) and self.isSameTree(p.right,q.right) 
+
 
 
         
