@@ -74,6 +74,7 @@ Consistency is the key to becoming a better problem solver.
 - [symmetric-tree](leetcode/Easy/symmetric-tree.py)
 - [valid-parentheses](leetcode/Easy/valid-parentheses.py)
 - [add-two-numbers](leetcode/Medium/add-two-numbers.py)
+- [count-complete-tree-nodes](leetcode/Medium/count-complete-tree-nodes.py)
 - [count-pairs-with-equal-digit-sum-and-index-gap](leetcode/Medium/count-pairs-with-equal-digit-sum-and-index-gap.py)
 - [evaluate-reverse-polish-notation](leetcode/Medium/evaluate-reverse-polish-notation.py)
 - [find-first-and-last-position-of-element-in-sorted-array](leetcode/Medium/find-first-and-last-position-of-element-in-sorted-array.py)
@@ -88,6 +89,7 @@ Consistency is the key to becoming a better problem solver.
 - [word-search](leetcode/Medium/word-search.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
