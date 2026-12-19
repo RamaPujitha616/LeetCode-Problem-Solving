@@ -1,0 +1,26 @@
+// Problem: Same Tree
+// Platform: leetcode
+// Rating/Difficulty: Easy
+// Language: python3
+// Verdict: Accepted
+// URL: https://leetcode.com/problems/same-tree/
+// Solved on: 2026-12-19T04:04:10.381Z
+
+# Definition for a binary tree node.
+# class TreeNode:
+#     def __init__(self, val=0, left=None, right=None):
+#         self.val = val
+#         self.left = left
+#         self.right = right
+class Solution:
+    def isSameTree(self, p: TreeNode | None, q: TreeNode | None) -> bool:
+        if p is None or q is None:
+            return p==q
+        elif p.val!=q.val:
+            return False
+        elif p.val==q.val:
+            return self.isSameTree(p.left,q.left) and self.isSameTree(p.right,q.right)
+        return True
+
+
+        
