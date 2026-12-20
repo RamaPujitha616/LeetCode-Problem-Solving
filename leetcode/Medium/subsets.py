@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/subsets/
-// Solved on: 2026-12-19T14:42:53.680Z
+// Solved on: 2026-12-20T17:27:28.590Z
 
 class Solution:
     def subsets(self, nums: list[int]) -> list[list[int]]:
