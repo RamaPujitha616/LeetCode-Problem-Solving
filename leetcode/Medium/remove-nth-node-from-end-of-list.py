@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/remove-nth-node-from-end-of-list/
-// Solved on: 2026-12-16T03:37:56.920Z
+// Solved on: 2026-12-20T17:28:29.671Z
 
 # Definition for singly-linked list.
 # class ListNode:
@@ -24,4 +24,5 @@ class Solution:
             slow=slow.next
         slow.next=slow.next.next
         return head
+        
         
