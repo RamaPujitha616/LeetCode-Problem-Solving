@@ -4,17 +4,14 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/counting-bits/
-// Solved on: 2026-12-22T06:04:49.805Z
+// Solved on: 2026-12-22T06:26:53.706Z
 
 class Solution:
     def countBits(self, n: int) -> list[int]:
-        
-        l=[]
-        for i in range(n+1):
-            c=0
-            while i:
-                if i%2==1:
-                    c+=1
-                i=i//2
-            l.append(c)
-        return l
+        dp=[0]*(n+1)
+        off=1
+        for i in range(1,n+1):
+            if off*2==i:
+                off=i
+            dp[i]=dp[i-off]+1
+        return dp
