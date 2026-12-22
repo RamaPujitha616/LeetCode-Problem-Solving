@@ -56,6 +56,7 @@ Consistency is the key to becoming a better problem solver.
 - [find-the-index-of-the-first-occurrence-in-a-string](leetcode/Easy/find-the-index-of-the-first-occurrence-in-a-string.py)
 - [flood-fill](leetcode/Easy/flood-fill.py)
 - [linked-list-cycle](leetcode/Easy/linked-list-cycle.py)
+- [longest-harmonious-subsequence](leetcode/Easy/longest-harmonious-subsequence.py)
 - [longest-subsequence-with-prime-differences-i](leetcode/Easy/longest-subsequence-with-prime-differences-i.py)
 - [maximum-depth-of-binary-tree](leetcode/Easy/maximum-depth-of-binary-tree.py)
 - [merge-two-sorted-lists](leetcode/Easy/merge-two-sorted-lists.py)
@@ -96,6 +97,7 @@ Consistency is the key to becoming a better problem solver.
 - [word-search](leetcode/Medium/word-search.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
