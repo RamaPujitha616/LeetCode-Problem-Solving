@@ -50,6 +50,7 @@ Consistency is the key to becoming a better problem solver.
 - [backspace-string-compare](leetcode/Easy/backspace-string-compare.py)
 - [baseball-game](leetcode/Easy/baseball-game.py)
 - [convert-binary-number-in-a-linked-list-to-integer](leetcode/Easy/convert-binary-number-in-a-linked-list-to-integer.py)
+- [counting-bits](leetcode/Easy/counting-bits.py)
 - [decode-xored-array](leetcode/Easy/decode-xored-array.py)
 - [fibonacci-number](leetcode/Easy/fibonacci-number.py)
 - [flood-fill](leetcode/Easy/flood-fill.py)
@@ -91,6 +92,7 @@ Consistency is the key to becoming a better problem solver.
 - [word-search](leetcode/Medium/word-search.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
