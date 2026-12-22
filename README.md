@@ -74,6 +74,7 @@ Consistency is the key to becoming a better problem solver.
 - [smallest-number-with-all-set-bits](leetcode/Easy/smallest-number-with-all-set-bits.py)
 - [sum-of-values-at-indices-with-k-set-bits](leetcode/Easy/sum-of-values-at-indices-with-k-set-bits.py)
 - [symmetric-tree](leetcode/Easy/symmetric-tree.py)
+- [two-sum](leetcode/Easy/two-sum.py)
 - [valid-parentheses](leetcode/Easy/valid-parentheses.py)
 - [add-two-numbers](leetcode/Medium/add-two-numbers.py)
 - [binary-tree-right-side-view](leetcode/Medium/binary-tree-right-side-view.py)
@@ -93,6 +94,7 @@ Consistency is the key to becoming a better problem solver.
 - [word-search](leetcode/Medium/word-search.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
