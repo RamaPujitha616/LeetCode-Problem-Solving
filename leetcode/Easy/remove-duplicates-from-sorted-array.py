@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
-// Solved on: 2026-12-12T12:09:11.718Z
+// Solved on: 2026-12-22T07:33:18.952Z
 
 class Solution(object):
     def removeDuplicates(self, nums):
