@@ -59,6 +59,7 @@ Consistency is the key to becoming a better problem solver.
 - [maximum-depth-of-binary-tree](leetcode/Easy/maximum-depth-of-binary-tree.py)
 - [merge-two-sorted-lists](leetcode/Easy/merge-two-sorted-lists.py)
 - [middle-of-the-linked-list](leetcode/Easy/middle-of-the-linked-list.py)
+- [minimum-deletions-for-at-most-k-distinct-characters](leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters.py)
 - [missing-number](leetcode/Easy/missing-number.py)
 - [next-greater-element-i](leetcode/Easy/next-greater-element-i.py)
 - [number-of-1-bits](leetcode/Easy/number-of-1-bits.py)
@@ -92,6 +93,7 @@ Consistency is the key to becoming a better problem solver.
 - [word-search](leetcode/Medium/word-search.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
