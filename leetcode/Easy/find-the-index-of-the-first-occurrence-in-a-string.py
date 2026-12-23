@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/
-// Solved on: 2026-12-22T16:59:27.836Z
+// Solved on: 2026-12-23T15:29:50.731Z
 
 class Solution:
     def strStr(self, haystack: str, needle: str) -> int:
@@ -24,3 +24,4 @@ class Solution:
                 i=i-j+1
                 j=0
         return -1
+        
