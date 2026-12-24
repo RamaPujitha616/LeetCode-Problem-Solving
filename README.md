@@ -94,12 +94,14 @@ Consistency is the key to becoming a better problem solver.
 - [remove-nth-node-from-end-of-list](leetcode/Medium/remove-nth-node-from-end-of-list.py)
 - [removing-stars-from-a-string](leetcode/Medium/removing-stars-from-a-string.py)
 - [reverse-linked-list-ii](leetcode/Medium/reverse-linked-list-ii.py)
+- [single-element-in-a-sorted-array](leetcode/Medium/single-element-in-a-sorted-array.py)
 - [subarray-sum-equals-k](leetcode/Medium/subarray-sum-equals-k.py)
 - [subsets](leetcode/Medium/subsets.py)
 - [validate-binary-search-tree](leetcode/Medium/validate-binary-search-tree.py)
 - [word-search](leetcode/Medium/word-search.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
