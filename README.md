@@ -66,6 +66,7 @@ Consistency is the key to becoming a better problem solver.
 - [missing-number](leetcode/Easy/missing-number.py)
 - [next-greater-element-i](leetcode/Easy/next-greater-element-i.py)
 - [number-of-1-bits](leetcode/Easy/number-of-1-bits.py)
+- [power-of-three](leetcode/Easy/power-of-three.py)
 - [power-of-two](leetcode/Easy/power-of-two.py)
 - [remove-duplicates-from-sorted-array](leetcode/Easy/remove-duplicates-from-sorted-array.py)
 - [remove-duplicates-from-sorted-list](leetcode/Easy/remove-duplicates-from-sorted-list.py)
@@ -99,6 +100,7 @@ Consistency is the key to becoming a better problem solver.
 - [word-search](leetcode/Medium/word-search.py)
 
 <!-- LEETCODE-LIST-END -->
+
 
 
 
