@@ -4,7 +4,7 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/move-zeroes/
-// Solved on: 2026-12-26T17:51:40.454Z
+// Solved on: 2026-12-28T15:24:32.491Z
 
 class Solution:
     def moveZeroes(self, nums: list[int]) -> None:
