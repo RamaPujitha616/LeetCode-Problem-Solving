@@ -4,9 +4,9 @@
 // Language: python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/merge-two-sorted-lists/
-// Solved on: 2027-01-01T17:13:48.988Z
+// Solved on: 2027-01-02T16:58:09.297Z
 
-# Definition for singly-linked list.
+# # Definition for singly-linked list.
 # class ListNode:
 #     def __init__(self, val=0, next=None):
 #         self.val = val
@@ -34,3 +34,4 @@ class Solution:
             
         return dummy.next
                 
+        
